@@ -1,0 +1,8 @@
+{
+  "extends": "roblox",
+  "presets": [{ "kind": "compass", "names": ["roblox"] }],
+  "settings": {
+    "rojoProject": "dev.project.json",
+    "analyzePaths": ["src", "tests/**/*.typecheck.luau", "tests/**/*.typeError.luau"]
+  }
+}

@@ -14,7 +14,7 @@ includes = [
 
 [target]
 environment = "roblox"
-lib = "src/init.luau"
+lib = "src/shared.luau"
 build_files = ["src"]
 
 [indices]

@@ -1,14 +1,11 @@
 {
-  "name": "voxelGrid-dev",
+  "name": "voxelGridDev",
   "tree": {
     "$className": "DataModel",
     "ReplicatedStorage": {
       "$className": "ReplicatedStorage",
-      "packages": {
-        "$className": "Folder",
-        "voxelGrid": {
-          "$path": "src"
-        }
+      "voxelGrid": {
+        "$path": "src"
       }
     }
   }

@@ -1,8 +1,8 @@
 # Install the pinned tools with rokit install from the repository root.
 
 [tools]
-selene = "Kampfkarren/selene@0.28.0"
+selene = "Kampfkarren/selene@0.31.0"
 lune = "filiptibell/lune@0.8.9"
 rojo = "rojo-rbx/rojo@7.7.0-rc.1"
-luau-lsp = "JohnnyMorganz/luau-lsp@1.66.0"
+luau-lsp = "JohnnyMorganz/luau-lsp@1.70.1"
 stylua = "JohnnyMorganz/StyLua@2.1.0"
