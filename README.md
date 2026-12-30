@@ -7,16 +7,17 @@ The package runs on the server and on clients alike. It reads nothing from the e
 
 ## Use
 
-`src/shared.luau` is the one entry. In a compass project the package is a pin in `luauPackages` and is required
-by its name:
+`src/shared.luau` is the one entry. In a compass project the package is a pin in `luauPackages`, and its entry is
+required by the package's name and its own:
 
 ```luau
-local VoxelGrid = require("@voxelGrid")
+local VoxelGridShared = require("@voxelGrid/shared")
 
-type VoxelGridComponent<Id> = VoxelGrid.VoxelGridComponent<Id>
+type VoxelGridComponent<Id> = VoxelGridShared.VoxelGridComponent<Id>
 
 -- Ids are players here. The annotation says so, since Luau infers no type that only a result holds.
-local newPlayerGrid: (cellSize: number) -> VoxelGridComponent<Player> = VoxelGrid.components.voxelGridComponent.new
+local newPlayerGrid: (cellSize: number) -> VoxelGridComponent<Player> =
+    VoxelGridShared.components.voxelGridComponent.new
 local grid = newPlayerGrid(127) -- cells 127 studs wide
 grid:setPosition(player, position) -- adds the id, or moves it
 grid:remove(player) -- does nothing for an id the grid does not hold
