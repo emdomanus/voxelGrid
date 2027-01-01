@@ -2,9 +2,9 @@
 --!optimize 2
 --!native
 local VoxelGridComponentPrivateTypes =
-	require("../../types/components/voxelGrid/voxelGridComponent/private")
+	require("../../../types/components/voxelGrid/shared/voxelGridComponent/private")
 local VoxelGridComponentTypes =
-	require("../../types/components/voxelGrid/voxelGridComponent/public")
+	require("../../../types/components/voxelGrid/shared/voxelGridComponent/public")
 
 type VoxelGridComponent<Id> = VoxelGridComponentTypes.VoxelGridComponent<Id>
 type VoxelGridComponentImpl<Id> = VoxelGridComponentPrivateTypes.VoxelGridComponentImpl<Id>

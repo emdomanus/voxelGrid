@@ -2,7 +2,7 @@
 --!optimize 2
 -- The grid through the package's entry. A consumer relies on one thing: no id within the radius is missing.
 local Roblox = require("@lune/roblox")
-local VoxelGridShared = require("../../../../src/shared")
+local VoxelGridShared = require("../../../../../src/shared")
 
 type VoxelGridComponent<Id> = VoxelGridShared.VoxelGridComponent<Id>
 

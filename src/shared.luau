@@ -1,8 +1,9 @@
 --!strict
 --!optimize 2
 -- The package's one entry, for the server and for clients alike. Requiring it creates nothing.
-local VoxelGridComponent = require("./components/voxelGrid/voxelGridComponent")
-local VoxelGridComponentTypes = require("./types/components/voxelGrid/voxelGridComponent/public")
+local VoxelGridComponent = require("./components/voxelGrid/shared/voxelGridComponent")
+local VoxelGridComponentTypes =
+	require("./types/components/voxelGrid/shared/voxelGridComponent/public")
 
 export type VoxelGridComponent<Id> = VoxelGridComponentTypes.VoxelGridComponent<Id>
 

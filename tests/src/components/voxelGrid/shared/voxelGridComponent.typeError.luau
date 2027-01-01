@@ -1,7 +1,7 @@
 --!strict
 --!optimize 2
 -- Every method is checked against what the grid's ids are.
-local VoxelGridShared = require("../../../../src/shared")
+local VoxelGridShared = require("../../../../../src/shared")
 
 type VoxelGridComponent<Id> = VoxelGridShared.VoxelGridComponent<Id>
 

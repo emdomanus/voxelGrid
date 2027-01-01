@@ -1,7 +1,7 @@
 --!strict
 --!optimize 2
 -- A consumer names what its ids are once, on the constructor: the solver infers no type that only a result holds.
-local VoxelGridShared = require("../../../../src/shared")
+local VoxelGridShared = require("../../../../../src/shared")
 
 type VoxelGridComponent<Id> = VoxelGridShared.VoxelGridComponent<Id>
 type Watcher = { read name: string, seconds: number }
